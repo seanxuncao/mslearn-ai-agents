@@ -14,3 +14,5 @@ If you choose to run the code from applications in this repository locally, it w
 
 If you encounter any problems in the exercises, please report them as **issues** in this repo.
 
+ALL lab links
+https://microsoftlearning.github.io/mslearn-ai-agents/
